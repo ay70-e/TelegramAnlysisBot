@@ -19,7 +19,7 @@ from telegram.ext import (
 )
 
 # --------------------------- CONFIG ---------------------------
-BOT_TOKEN = os.environ.get('TG_BOT_TOKEN') or '5640431928:AAE17MsgYcmaziKly9SDS3HugE5baTuu-m4'
+BOT_TOKEN = os.environ.get('TG_BOT_TOKEN') 
 DB_PATH = 'group_analytics.db'
 ADMIN_USER_IDS = os.getenv("BOT_TOKEN")
 LOG_FILE = 'bot.log'
